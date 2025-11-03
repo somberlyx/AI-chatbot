@@ -55,4 +55,8 @@ class ChatbotAssisstant:
         words = nltk.word_tokenize(text)
         words = [lemmatizer.lemmatize(word.lower()) for word in words]
 
+        return words
+
+chatbot = ChatbotAssisstant('intents.json')
+chatbot.tokenize_and_lemmatize('Hello world, How are you? I am programming in Python today')
 
