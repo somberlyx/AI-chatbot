@@ -31,3 +31,28 @@ class ChatbotModel(nn.Module):
         x = self.relu(self.fc2(x))
         x = self.dropout(x)
         x = self.fc3(x)
+
+class ChatbotAssisstant:
+
+    def __init__(self, intents_path, function_mappings = None):
+        self.model = None
+        self.intents_path = intents_path
+
+        self.documents = [] #needed to turn our example sentences into numbers
+        self.vocabulary = [] #needed to turn our example sentences into numbers
+        self.intents = [] #Assign probabilities for each possible answer
+        self.intents_responses = [] #list of choices for the outputs
+
+        self.function_mappings = function_mappings
+
+        self.X = None #Matrix
+        self.y = None #Vectors
+
+    @staticmethod
+    def tokenize_and_lemmatize(text):
+        lemmatizer = nltk.WordNetLemmatizer()
+
+        words = nltk.word_tokenize(text)
+        words = [lemmatizer.lemmatize(word.lower()) for word in words]
+
+
