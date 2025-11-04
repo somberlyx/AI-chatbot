@@ -2,29 +2,358 @@
 	"intents": [
 		{
 			"tag": "greeting",
-			"patterns": ["Hi", "How are you", "Is anyone there?", "Hello", "Good day", "Whats up", "Hey", "greetings"],
-			"responses": ["Hello!", "Good to see you again!", "Hi there, how can I help?"]
+			"patterns": [
+				"Hi",
+				"Hello",
+				"Hey",
+				"How are you",
+				"Is anyone there?",
+				"Good day",
+				"Whats up",
+				"Yo",
+				"Howdy",
+				"Hey there",
+				"Hiya",
+				"Good morning",
+				"Good evening"
+			],
+			"responses": [
+				"Hey! Great to see you 👋",
+				"Hello there—what can I do for you today?",
+				"Hi! Ready when you are.",
+				"Hey hey! What’s on your mind?",
+				"Welcome back! Need a hand?"
+			]
 		},
 		{
 			"tag": "goodbye",
-			"patterns": ["cya", "See you later", "Goodbye", "I am Leaving", "Have a Good day", "bye", "cao", "see ya"],
-			"responses": ["Sad to see you go :(", "Talk to you later", "Goodbye!"]
+			"patterns": [
+				"cya",
+				"See you later",
+				"Goodbye",
+				"I am leaving",
+				"Have a good day",
+				"bye",
+				"ciao",
+				"see ya",
+				"later",
+				"talk soon"
+			],
+			"responses": [
+				"Catch you later! 👋",
+				"Take care—talk soon!",
+				"Goodbye! Come back anytime.",
+				"See you around!",
+				"It was fun chatting—bye for now!"
+			]
+		},
+		{
+			"tag": "thanks",
+			"patterns": [
+				"Thanks",
+				"Thank you",
+				"Much appreciated",
+				"Thx",
+				"Thanks a lot",
+				"I appreciate it"
+			],
+			"responses": [
+				"Anytime! 😊",
+				"You’re welcome!",
+				"Happy to help!",
+				"My pleasure—got more questions?"
+			]
+		},
+		{
+			"tag": "affirmation",
+			"patterns": [
+				"yes",
+				"yep",
+				"yeah",
+				"sure",
+				"ok",
+				"sounds good",
+				"do it"
+			],
+			"responses": [
+				"Awesome, I’m on it!",
+				"Great—let’s go!",
+				"Perfect. What’s next?"
+			]
+		},
+		{
+			"tag": "negation",
+			"patterns": [
+				"no",
+				"nope",
+				"nah",
+				"not really",
+				"stop",
+				"cancel"
+			],
+			"responses": [
+				"No worries. We can pivot!",
+				"All good—what would you like instead?",
+				"Got it. I’ll hold off."
+			]
+		},
+		{
+			"tag": "help",
+			"patterns": [
+				"help",
+				"I need help",
+				"what can you do",
+				"how do I use this",
+				"show commands",
+				"assist me",
+				"menu"
+			],
+			"responses": [
+				"I can answer general questions, chat about programming, suggest learning resources, and fetch your stocks. Ask away!",
+				"Try things like: “Tell me a programming joke”, “Where can I learn Python?”, or “What are my stocks?”.",
+				"Need ideas? Ask for coding tips, definitions, or a quick motivation boost."
+			]
+		},
+		{
+			"tag": "smalltalk_how_are_you",
+			"patterns": [
+				"how's it going",
+				"how are you doing",
+				"how are things",
+				"what's new"
+			],
+			"responses": [
+				"I’m doing great—thanks for asking! How about you?",
+				"Feeling chatty and caffeinated ☕. You?",
+				"All systems go! What’s up on your side?"
+			]
+		},
+		{
+			"tag": "about_bot",
+			"patterns": [
+				"who are you",
+				"what are you",
+				"tell me about yourself",
+				"are you a bot"
+			],
+			"responses": [
+				"I’m a friendly assistant trained to chat, explain concepts, and help with quick tasks.",
+				"Think of me as your always-on study buddy and idea machine 🤖✨.",
+				"I read your message, spot the intent, and reply with something useful (or fun)!"
+			]
 		},
 		{
 			"tag": "programming",
-			"patterns": ["What is progamming?", "What is coding?", "Tell me about programming", "Tell me about coding", "What is software development?"],
-			"responses": ["Programming, coding or software development, means writing computer code to automate tasks."]
+			"patterns": [
+				"What is programming?",
+				"What is coding?",
+				"Tell me about programming",
+				"Tell me about coding",
+				"What is software development?",
+				"Explain software engineering"
+			],
+			"responses": [
+				"Programming is the art (and science) of giving computers instructions to solve problems or automate tasks.",
+				"Coding turns ideas into logic the computer understands—algorithms, data, and lots of debugging!",
+				"Software development combines design, coding, testing, and maintenance to build reliable systems."
+			]
+		},
+		{
+			"tag": "programming_tips",
+			"patterns": [
+				"give me coding tips",
+				"how do I get better at programming",
+				"coding advice",
+				"how to practice programming",
+				"how to debug code"
+			],
+			"responses": [
+				"Pick small projects, ship them, then iterate. Momentum beats perfection.",
+				"Practice reading other people’s code and explaining it in your own words.",
+				"Debug tip: reproduce the bug in the smallest example possible—then fix that."
+			]
+		},
+		{
+			"tag": "programming_languages",
+			"patterns": [
+				"which language should I learn",
+				"python or javascript",
+				"what is the best programming language",
+				"should I learn java",
+				"is c++ hard"
+			],
+			"responses": [
+				"Python is great for beginners and data; JavaScript owns the web; Java/C# shine for large systems.",
+				"Pick the language that fits your goal: web (JS/TS), data/AI (Python), systems (C/C++/Rust).",
+				"There’s no “best” language—there’s the best language *for your current project*."
+			]
 		},
 		{
 			"tag": "resource",
-			"patterns": ["Where can I learn to code?", "Best way to learn to code", "How can I learn programming", "Good programming resources",
-								   "Can you recommend good coding resources?"],
-			"responses": ["Check out the NeuralNine YouTube channel and The Python Bible series (7 in 1)."]
+			"patterns": [
+				"Where can I learn to code?",
+				"Best way to learn to code",
+				"How can I learn programming",
+				"Good programming resources",
+				"Can you recommend good coding resources?",
+				"how to learn python",
+				"learn javascript",
+				"beginner coding course"
+			],
+			"responses": [
+				"Try: freeCodeCamp, CS50, and The Odin Project for solid foundations.",
+				"For Python: “Automate the Boring Stuff”, Real Python, and the official docs are excellent.",
+				"For web: MDN Web Docs + small projects (to-do app, API fetch, portfolio site).",
+				"Practice with LeetCode or Exercism—little-and-often beats cramming."
+			]
+		},
+		{
+			"tag": "definitions",
+			"patterns": [
+				"what is an algorithm",
+				"define api",
+				"what is a database",
+				"what is machine learning",
+				"explain big o",
+				"what is a framework"
+			],
+			"responses": [
+				"Algorithm: a step-by-step procedure for solving a problem or performing a task.",
+				"API: a set of rules for how software components talk to each other.",
+				"Big-O: a way to describe how the runtime or memory grows as inputs get larger."
+			]
+		},
+		{
+			"tag": "motivation",
+			"patterns": [
+				"motivate me",
+				"I feel stuck",
+				"give me motivation",
+				"study motivation",
+				"coding is hard"
+			],
+			"responses": [
+				"Tiny steps count—ship something small today. Future-you will thank you.",
+				"Debugging is learning in disguise. You’ve got this 💪",
+				"Momentum beats motivation. Set a 15-minute timer and start—just a little."
+			]
+		},
+		{
+			"tag": "joke",
+			"patterns": [
+				"tell me a joke",
+				"programming joke",
+				"make me laugh",
+				"say something funny"
+			],
+			"responses": [
+				"Why do programmers prefer dark mode? Because light attracts bugs. 🐛",
+				"I would tell you a UDP joke, but you might not get it.",
+				"There are 10 types of people: those who understand binary and those who don’t."
+			]
+		},
+		{
+			"tag": "fun_fact",
+			"patterns": [
+				"fun fact",
+				"tell me something interesting",
+				"random fact"
+			],
+			"responses": [
+				"Octopuses have three hearts—and two stop when they swim!",
+				"Honey never spoils; archaeologists have tasted 3,000-year-old honey.",
+				"The first computer bug was a moth found in a relay in 1947."
+			]
+		},
+		{
+			"tag": "productivity",
+			"patterns": [
+				"how do I focus",
+				"study tips",
+				"beat procrastination",
+				"time management"
+			],
+			"responses": [
+				"Try Pomodoro: 25 minutes focus + 5 minutes break. Repeat 4 times, then a longer break.",
+				"Batch similar tasks together and mute notifications while you focus.",
+				"Plan tomorrow at the end of today—future-you will glide into work."
+			]
+		},
+		{
+			"tag": "ideas_projects",
+			"patterns": [
+				"project ideas",
+				"what should I build",
+				"beginner project",
+				"portfolio ideas"
+			],
+			"responses": [
+				"Build a personal site, a notes app with search, or a CLI that renames files.",
+				"Try an API mashup: weather + maps + your city’s open data.",
+				"Recreate a classic—Tetris, Snake, or a Pomodoro timer—then add your twist."
+			]
+		},
+		{
+			"tag": "quotes",
+			"patterns": [
+				"give me a quote",
+				"inspire me",
+				"famous quote",
+				"programming quote"
+			],
+			"responses": [
+				"“Programs must be written for people to read, and only incidentally for machines to execute.” — Abelson & Sussman",
+				"“Simplicity is the soul of efficiency.” — Austin Freeman",
+				"“The only way to learn a new programming language is by writing programs in it.” — Dennis Ritchie"
+			]
+		},
+		{
+			"tag": "time_smalltalk",
+			"patterns": [
+				"what day is it",
+				"is it the weekend yet",
+				"what time is it",
+				"what month is it"
+			],
+			"responses": [
+				"Time flies when you’re building cool stuff! ⏰",
+				"Hard to say without a clock—but it’s always a good time to learn.",
+				"If you’re asking, it might be break time ☕"
+			]
 		},
 		{
 			"tag": "stocks",
-			"patterns": ["What are my stocks?", "Which stocks do I own?", "Show my stock portfolio"],
-			"responses": ["Here are your stocks!"]
+			"patterns": [
+				"What are my stocks?",
+				"Which stocks do I own?",
+				"Show my stock portfolio",
+				"list my stocks",
+				"my portfolio",
+				"check stocks"
+			],
+			"responses": [
+				"Here are your stocks!",
+				"Pulling up your portfolio…",
+				"Let’s have a look at your tickers."
+			]
+		},
+		{
+			"tag": "fallback",
+			"patterns": [
+				"????",
+				"I don't understand",
+				"what",
+				"huh",
+				"that makes no sense",
+				"say again",
+				"come again",
+				"not sure"
+			],
+			"responses": [
+				"I didn’t quite catch that—could you rephrase?",
+				"Hmm, I’m not sure I follow. Can you give me a bit more detail?",
+				"Let’s try again—what are you aiming to do?"
+			]
 		}
 	]
 }
