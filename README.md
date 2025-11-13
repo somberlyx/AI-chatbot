@@ -24,13 +24,13 @@ How It Works (TL;DR)
 
 
 Overview of Classes
-- ChatbotModel(nn.Module)
+1. ChatbotModel(nn.Module)
 - A small MLP:
 - Linear(input_size → 128) → ReLU → Dropout(0.5)
 - Linear(128 → 64) → ReLU → Dropout(0.5)
 - Linear(64 → num_intents) → logits
 
-- ChatbotAssistant
+2. ChatbotAssistant
 - Key methods:
 - parse_intents(): builds self.vocabulary, self.word2idx, self.documents, self.intents, and self.intents_responses
 - bag_of_words(tokens): fixed-length binary vector of size |V|
